@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ipc-302",
+    "title": "IPC Section 302 — Murder",
+    "content": "Section 302 of the Indian Penal Code deals with punishment for murder. Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine. Murder is defined under Section 300 IPC — culpable homicide is murder if the act is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause death, or with the intention of causing bodily injury which is sufficient in the ordinary course of nature to cause death, or if the person committing the act knows that it is so imminently dangerous that it must in all probability cause death. The burden of proof lies on the prosecution to prove beyond reasonable doubt that the accused committed murder. The court considers motive, circumstantial evidence, eyewitness testimony, and forensic evidence.",
+    "section": "302",
+    "act": "Indian Penal Code",
+    "category": "criminal"
+  },
+  {
+    "id": "ipc-376",
+    "title": "IPC Section 376 — Rape",
+    "content": "Section 376 of the Indian Penal Code prescribes punishment for the offence of rape as defined under Section 375. The minimum punishment is rigorous imprisonment for not less than 10 years, which may extend to imprisonment for life, and the convict shall also be liable to fine. In cases of gang rape (Section 376D), the minimum punishment is 20 years rigorous imprisonment. The Criminal Law Amendment Act 2013 (post-Nirbhaya case) significantly expanded the definition and increased penalties. Consent must be free, voluntary, and informed. Consent obtained through fear, intoxication, unsoundness of mind, or by impersonation is not valid consent. The victim's statement carries significant weight and corroboration is not mandatory for conviction.",
+    "section": "376",
+    "act": "Indian Penal Code",
+    "category": "criminal"
+  },
+  {
+    "id": "ipc-420",
+    "title": "IPC Section 420 — Cheating and Dishonestly Inducing Delivery of Property",
+    "content": "Section 420 IPC deals with cheating and dishonestly inducing delivery of property. Whoever cheats and thereby dishonestly induces the person deceived to deliver any property, or to make, alter or destroy any valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine. The essential ingredients are: (1) deception of a person, (2) fraudulent or dishonest inducement to deliver property or alter valuable security, (3) the person deceived must have been induced to do so. Common examples include fraud in business transactions, real estate scams, Ponzi schemes, fake investment schemes, and identity fraud. FIR can be filed at the local police station with documentary evidence of the fraud.",
+    "section": "420",
+    "act": "Indian Penal Code",
+    "category": "criminal"
+  },
+  {
+    "id": "ipc-498a",
+    "title": "IPC Section 498A — Cruelty by Husband or Relatives",
+    "content": "Section 498A of IPC deals with cruelty by husband or his relatives towards a married woman. If the husband or any relative subjects a woman to cruelty, they shall be punished with imprisonment for up to three years and shall also be liable to fine. Cruelty includes: (a) any willful conduct likely to drive the woman to commit suicide or cause grave injury to life, limb or health (mental or physical), and (b) harassment with a view to coercing the woman or her relatives to meet unlawful demands for property or valuable security (dowry harassment). This is a cognizable and non-bailable offence. The Supreme Court in Arnesh Kumar v. State of Bihar (2014) directed that police should not automatically arrest under 498A — a preliminary inquiry is required. Women can file complaints at the local police station, Women's Cell, or approach the magistrate directly under Section 156(3) CrPC.",
+    "section": "498A",
+    "act": "Indian Penal Code",
+    "category": "family"
+  },
+  {
+    "id": "ipc-304b",
+    "title": "IPC Section 304B — Dowry Death",
+    "content": "Section 304B deals with dowry death. If the death of a woman is caused by burns or bodily injury, or occurs otherwise than under normal circumstances, within seven years of marriage, and it is shown that before her death she was subjected to cruelty or harassment by her husband or any relative in connection with demand for dowry, such death shall be called dowry death. The husband or relative shall be punished with imprisonment for not less than seven years, which may extend to imprisonment for life. Under Section 113B of the Indian Evidence Act, if a woman dies within seven years of marriage under unnatural circumstances, and it is shown she was subjected to cruelty for dowry, the court shall presume the husband or relative caused her death. This shifts the burden of proof to the accused.",
+    "section": "304B",
+    "act": "Indian Penal Code",
+    "category": "family"
+  },
+  {
+    "id": "cpc-civil-suit",
+    "title": "Civil Suit Procedure under CPC",
+    "content": "The Code of Civil Procedure (CPC) 1908 governs the procedure for civil litigation in India. A civil suit begins with filing a plaint (Section 26, Order VII) in the appropriate court based on subject matter and territorial jurisdiction. The plaint must contain facts of the cause of action, relief sought, and court fees must be paid. After filing, summons are issued to the defendant (Order V). The defendant files a written statement within 30 days (extendable to 90 days). The court then frames issues (Order XIV). Discovery and inspection of documents follows (Order XI). Evidence is recorded (Order XVIII) — examination-in-chief, cross-examination, and re-examination. Arguments are heard, and the court delivers judgment. The entire process typically takes 2-5 years in district courts. Appeals lie to the High Court under Section 96 CPC, and further to the Supreme Court under Article 136 of the Constitution.",
+    "section": "General",
+    "act": "Code of Civil Procedure",
+    "category": "civil"
+  },
+  {
+    "id": "hma-divorce",
+    "title": "Hindu Marriage Act — Grounds for Divorce",
+    "content": "Under Section 13 of the Hindu Marriage Act, 1955, either spouse can seek divorce on the following grounds: (1) Adultery — voluntary sexual intercourse with another person, (2) Cruelty — mental or physical cruelty making it impossible to live together, (3) Desertion — continuous desertion for at least two years, (4) Conversion — conversion to another religion, (5) Unsoundness of mind — mental disorder making cohabitation impossible, (6) Leprosy — virulent and incurable form, (7) Venereal disease — communicable form, (8) Renunciation — renunciation of the world by entering religious order, (9) Not heard alive — not being heard of as alive for seven years. Additionally, a wife can seek divorce if the husband is guilty of rape, sodomy, or bestiality (Section 13(2)). Mutual consent divorce is available under Section 13B after living separately for one year — this is the fastest route, typically taking 6-18 months.",
+    "section": "13",
+    "act": "Hindu Marriage Act",
+    "category": "family"
+  },
+  {
+    "id": "hma-maintenance",
+    "title": "Maintenance Rights under Hindu Marriage Act and CrPC",
+    "content": "Maintenance rights for spouses are provided under multiple laws. Section 24 of the Hindu Marriage Act allows either spouse to claim maintenance pendente lite (during proceedings). Section 25 allows permanent alimony after divorce. Section 125 CrPC provides maintenance to wife, children, and parents — applicable to all religions. The wife must prove she has no independent income sufficient for maintenance. The amount is determined based on the husband's income, wife's needs, standard of living during marriage, and number of dependents. Typically courts award 20-30% of the husband's income. Under the Protection of Women from Domestic Violence Act 2005, the aggrieved woman can seek monetary relief including maintenance. The Supreme Court has held that maintenance should be adequate to enable the wife to live with dignity.",
+    "section": "24, 25",
+    "act": "Hindu Marriage Act / CrPC 125",
+    "category": "family"
+  },
+  {
+    "id": "property-transfer",
+    "title": "Transfer of Property — Sale and Registration",
+    "content": "The Transfer of Property Act, 1882 governs property transactions in India. A sale of immovable property (Section 54) worth more than Rs. 100 must be made through a registered instrument (sale deed). The Registration Act, 1908 mandates registration of documents relating to immovable property. Key steps: (1) Due diligence — verify title, encumbrance certificate, property tax receipts, approved plans, (2) Draft sale agreement with terms and token advance, (3) Pay stamp duty (varies by state, typically 5-7% of property value), (4) Execute sale deed on stamp paper, (5) Register at Sub-Registrar office with both parties, two witnesses, and required documents (ID proof, photos, original title documents), (6) Mutation in municipal records. Always verify the chain of title for at least 30 years. Check for litigation, mortgages, and government acquisition orders.",
+    "section": "54",
+    "act": "Transfer of Property Act",
+    "category": "property"
+  },
+  {
+    "id": "property-dispute",
+    "title": "Property Disputes — Partition and Succession",
+    "content": "Property disputes in India commonly involve partition, inheritance, and boundary disputes. Under Hindu Succession Act, 1956 (amended 2005), daughters have equal coparcenary rights in ancestral property. A partition suit can be filed under Order XX Rule 18 CPC. The court appoints a commissioner to inspect and divide the property. If physical partition is not possible, the court orders sale and division of proceeds. For self-acquired property, the owner has absolute right of disposal through will or gift. If a person dies intestate (without will), property devolves according to Hindu Succession Act (Class I heirs get equal shares — son, daughter, widow, mother). For Muslims, inheritance follows Muslim Personal Law — fixed shares prescribed in Quran. Always attempt mediation before filing suit — courts now mandate mediation under Section 89 CPC.",
+    "section": "Various",
+    "act": "Hindu Succession Act / CPC",
+    "category": "property"
+  },
+  {
+    "id": "consumer-protection",
+    "title": "Consumer Protection Act, 2019",
+    "content": "The Consumer Protection Act, 2019 replaced the 1986 Act and provides enhanced consumer rights. A consumer can file a complaint for defective goods, deficient services, unfair trade practices, or misleading advertisements. Complaints can be filed online through the e-Daakhil portal. Jurisdiction: District Commission (up to Rs. 1 crore), State Commission (Rs. 1 crore to Rs. 10 crore), National Commission (above Rs. 10 crore). No court fee is required for claims up to Rs. 5 lakh. The complaint must be filed within 2 years from the date of cause of action. Remedies include replacement of goods, refund, compensation for loss/injury, discontinuation of unfair practice, and punitive damages. The Act also introduces product liability — manufacturers, sellers, and service providers can be held liable for defective products causing harm.",
+    "section": "General",
+    "act": "Consumer Protection Act",
+    "category": "consumer"
+  },
+  {
+    "id": "bail-provisions",
+    "title": "Bail Provisions in Indian Law",
+    "content": "Bail is a legal mechanism allowing temporary release of an accused pending trial. Types: (1) Regular bail — under Sections 437 and 439 CrPC, (2) Anticipatory bail — under Section 438 CrPC, applied before arrest, (3) Interim bail — temporary bail for a short period, (4) Default bail — under Section 167(2) CrPC if chargesheet not filed within prescribed time (60/90 days). For bailable offences (punishment up to 3 years), bail is a right — police must grant it. For non-bailable offences, bail is at the court's discretion. Factors considered: nature and gravity of offence, evidence, likelihood of fleeing, tampering with evidence, criminal history, and health of accused. The Supreme Court in Dataram Singh v. State of UP emphasized that bail is the rule, jail is the exception. For anticipatory bail, approach Sessions Court or High Court before arrest with grounds for apprehension.",
+    "section": "437-439",
+    "act": "Code of Criminal Procedure",
+    "category": "criminal"
+  },
+  {
+    "id": "fir-process",
+    "title": "FIR Filing Process",
+    "content": "A First Information Report (FIR) is the first step in criminal proceedings. Under Section 154 CrPC, any person can file an FIR at the police station having jurisdiction over the area where the offence occurred. Key points: (1) FIR can be filed for cognizable offences (where police can arrest without warrant), (2) Police cannot refuse to register FIR for cognizable offences — this is mandated by Supreme Court in Lalita Kumari v. Govt of UP (2014), (3) FIR can be filed orally or in writing, (4) The informant must sign/thumbprint the FIR, (5) A free copy must be given to the informant, (6) Zero FIR can be filed at any police station regardless of jurisdiction — it will be transferred later, (7) If police refuse, complaint can be made to SP/DCP or directly to Magistrate under Section 156(3) CrPC, (8) E-FIR facility is available in many states for certain offences. The FIR should contain details of the incident — what happened, when, where, who was involved, and names of witnesses.",
+    "section": "154",
+    "act": "Code of Criminal Procedure",
+    "category": "criminal"
+  },
+  {
+    "id": "tenant-rights",
+    "title": "Tenant Rights in India",
+    "content": "Tenant rights in India are governed by state-specific Rent Control Acts and the Model Tenancy Act 2021. Key rights: (1) Right to fair rent — landlord cannot charge excessive rent; rent revision governed by Act provisions, (2) Protection against eviction — tenant cannot be evicted without due process; grounds include non-payment of rent, subletting without permission, damage to property, personal use by landlord, (3) Right to essential services — landlord cannot cut water, electricity, or other services, (4) Right to receipt — tenant is entitled to rent receipts, (5) Security deposit — typically 2-3 months rent (varies by state); must be refunded on vacating after deducting damages, (6) Right to privacy — landlord must give notice before entering, (7) Written agreement — always insist on a registered rent agreement (mandatory for 12+ months). Disputes are adjudicated by Rent Controller/Rent Court. The Model Tenancy Act 2021 aims to balance landlord-tenant rights with faster dispute resolution.",
+    "section": "Various",
+    "act": "Rent Control Acts / Model Tenancy Act",
+    "category": "property"
+  },
+  {
+    "id": "cyber-crime",
+    "title": "Cyber Crime Laws — IT Act 2000",
+    "content": "The Information Technology Act, 2000 (amended 2008) is the primary law governing cyber crimes in India. Key provisions: Section 43 — unauthorized access to computer, penalty up to Rs. 1 crore. Section 66 — computer related offences (hacking), imprisonment up to 3 years. Section 66C — identity theft, up to 3 years imprisonment. Section 66D — cheating by personation using computer, up to 3 years. Section 66E — violation of privacy, up to 3 years. Section 67 — publishing obscene material electronically, up to 5 years. Section 67A — publishing sexually explicit material, up to 7 years. Section 67B — child pornography, up to 7 years. For reporting: file complaint at cybercrime.gov.in portal or local Cyber Crime Cell. Preserve all digital evidence — screenshots, URLs, transaction records, email headers. The Intermediary Guidelines 2021 require social media platforms to have grievance officers and comply with takedown requests within 36 hours for certain content.",
+    "section": "43-67B",
+    "act": "Information Technology Act",
+    "category": "criminal"
+  },
+  {
+    "id": "labor-rights",
+    "title": "Employee and Labor Rights",
+    "content": "Key employment laws in India: (1) Industrial Disputes Act 1947 — governs layoffs, retrenchment, closure; employer must give 1 month notice or pay for retrenchment; prior government approval needed for establishments with 100+ workers, (2) Payment of Wages Act 1936 — wages must be paid before 7th/10th of month; unauthorized deductions prohibited, (3) Minimum Wages Act 1948 — employer must pay at least minimum wage as notified by state government, (4) Payment of Gratuity Act 1972 — 15 days wages for each year of service after 5 years of continuous service, (5) Employees Provident Fund Act 1952 — 12% of basic salary contributed by employer and employee each, (6) Maternity Benefit Act 1961 — 26 weeks paid maternity leave for first two children, (7) Sexual Harassment of Women at Workplace Act 2013 — mandatory Internal Complaints Committee for organizations with 10+ employees. For disputes, approach Labour Commissioner or file case in Labour Court.",
+    "section": "Various",
+    "act": "Various Labor Laws",
+    "category": "civil"
+  },
+  {
+    "id": "dv-act",
+    "title": "Protection of Women from Domestic Violence Act, 2005",
+    "content": "The DV Act provides civil remedies to women subjected to domestic violence. Domestic violence includes physical, sexual, verbal, emotional, and economic abuse. Any woman in a domestic relationship (wife, live-in partner, sister, mother, daughter) can file a complaint. Remedies: (1) Protection Order — prohibiting respondent from committing violence, (2) Residence Order — preventing eviction from shared household, (3) Monetary Relief — maintenance, medical expenses, loss of earnings, (4) Custody Order — temporary custody of children, (5) Compensation Order — for injuries and emotional distress. Complaint can be filed with Protection Officer, police, or directly to Magistrate. The Magistrate must dispose of the case within 60 days. The respondent can be imprisoned for up to 1 year for breach of protection order. The Act applies to all women regardless of religion. Important: Domestic violence cases can be filed alongside 498A IPC proceedings.",
+    "section": "General",
+    "act": "Protection of Women from Domestic Violence Act",
+    "category": "family"
+  },
+  {
+    "id": "rti-act",
+    "title": "Right to Information Act, 2005",
+    "content": "The RTI Act empowers citizens to seek information from public authorities. Any citizen can file an RTI application to any government body. Process: (1) Write application addressed to Public Information Officer (PIO) of the concerned department, (2) Pay Rs. 10 fee (BPL citizens exempt), (3) Specify the information sought clearly, (4) No need to give reason for seeking information, (5) PIO must respond within 30 days (48 hours if life/liberty involved), (6) If denied or no response, file first appeal to Appellate Authority within 30 days, (7) Second appeal to State/Central Information Commission within 90 days. PIO can be penalized Rs. 250/day for delay (max Rs. 25,000). Certain information is exempt: national security, cabinet papers, trade secrets, personal privacy. RTI can be filed online at rtionline.gov.in for central departments. State departments have their own portals.",
+    "section": "General",
+    "act": "Right to Information Act",
+    "category": "civil"
+  },
+  {
+    "id": "cheque-bounce",
+    "title": "Cheque Bounce — Section 138 NI Act",
+    "content": "Section 138 of the Negotiable Instruments Act, 1881 deals with dishonour of cheques. If a cheque issued for discharge of a debt or liability is returned unpaid due to insufficient funds, the drawer can be punished with imprisonment up to 2 years, or fine up to twice the cheque amount, or both. Procedure: (1) After cheque bounces, payee must send written demand notice within 30 days, (2) If drawer fails to pay within 15 days of receiving notice, (3) Payee must file complaint within 30 days of expiry of 15-day period, (4) Complaint filed before Magistrate court. The Supreme Court in Dashrath Rupsingh Rathod v. State of Maharashtra held that the complaint must be filed where the cheque was delivered for collection. Recent amendments allow filing where the payee's bank branch is located. This is a compoundable offence — settlement is possible at any stage. Courts can also award compensation to the complainant under Section 357 CrPC.",
+    "section": "138",
+    "act": "Negotiable Instruments Act",
+    "category": "civil"
+  },
+  {
+    "id": "motor-accident",
+    "title": "Motor Accident Claims",
+    "content": "The Motor Vehicles Act, 1988 provides for compensation in motor accident cases. Claims are filed before the Motor Accidents Claims Tribunal (MACT). Types: (1) Fault-based claims under Section 166 — claimant must prove negligence of driver/owner, (2) No-fault claims under Section 163A — fixed compensation based on Second Schedule, no need to prove fault (max Rs. 50,000 for death, Rs. 25,000 for permanent disability). For fault-based claims, compensation is calculated using the multiplier method — annual income multiplied by a factor based on age (ranging from 5 to 18). Additional compensation for pain and suffering, medical expenses, loss of consortium, and funeral expenses. Third-party insurance is mandatory for all vehicles. Claims must be filed within 6 months (extendable with sufficient cause). Hit-and-run cases — claim from Solatium Fund through District Collector.",
+    "section": "163A, 166",
+    "act": "Motor Vehicles Act",
+    "category": "civil"
+  },
+  {
+    "id": "ipc-304-culpable-homicide",
+    "title": "IPC Section 304 — Culpable Homicide Not Amounting to Murder",
+    "content": "Section 304 IPC deals with culpable homicide not amounting to murder. This applies when the act falls under one of the exceptions in Section 300 — provocation, private defence exceeded, public servant exceeding powers, sudden fight, or consent of victim above 18. Punishment: Part I (with intention) — imprisonment for life or up to 10 years with fine. Part II (without intention but with knowledge) — up to 10 years imprisonment with fine. The key difference from murder (Section 302) is the degree of intention and knowledge. Courts determine the distinction based on the nature of weapon, number of blows, part of body targeted, severity of injuries, and prior enmity. The classic test from Virsa Singh v. State of Punjab (1958) — if the bodily injury intended is sufficient in ordinary course to cause death, it is murder.",
+    "section": "304",
+    "act": "Indian Penal Code",
+    "category": "criminal"
+  },
+  {
+    "id": "arbitration-act",
+    "title": "Arbitration and Conciliation Act, 1996",
+    "content": "Arbitration is an alternative dispute resolution mechanism for resolving commercial disputes outside courts. Key features: (1) Party autonomy — parties choose arbitrator, procedure, and venue, (2) Arbitration agreement must be in writing (Section 7), (3) Court must refer parties to arbitration if valid agreement exists (Section 8), (4) Tribunal has power to grant interim measures (Section 17), (5) Award must be made within 12 months (extendable by 6 months by parties), (6) Award is enforceable as court decree (Section 36), (7) Limited grounds for challenge — incapacity, invalid agreement, not given proper notice, beyond scope, contrary to public policy (Section 34), (8) Challenge must be filed within 3 months of receiving award. The 2015 and 2019 amendments strengthened arbitration — reduced court interference, established Arbitration Council of India, and introduced confidentiality provisions. For international disputes, SIAC, ICC, and LCIA are popular institutional forums.",
+    "section": "General",
+    "act": "Arbitration and Conciliation Act",
+    "category": "civil"
+  },
+  {
+    "id": "posh-act",
+    "title": "Prevention of Sexual Harassment at Workplace",
+    "content": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 mandates a safe workplace for women. Key provisions: (1) Every employer with 10+ employees must constitute an Internal Complaints Committee (ICC), (2) Sexual harassment includes unwelcome physical contact, demand for sexual favours, sexually coloured remarks, showing pornography, any unwelcome sexual behaviour, (3) The aggrieved woman must file complaint within 3 months (extendable by 3 months), (4) ICC must complete inquiry within 90 days, (5) Employer must act on ICC recommendations within 60 days, (6) Penalties: fine up to Rs. 50,000 for first offence, cancellation of business licence for repeat offence, (7) The Act covers all women — permanent, temporary, contractual, even visitors, (8) Conciliation is possible at the woman's request before inquiry, (9) Confidentiality must be maintained — publishing details is punishable. Non-compliance by employer is a punishable offence.",
+    "section": "General",
+    "act": "POSH Act 2013",
+    "category": "civil"
+  },
+  {
+    "id": "land-acquisition",
+    "title": "Right to Fair Compensation and Land Acquisition Act, 2013",
+    "content": "The RFCTLARR Act 2013 replaced the colonial Land Acquisition Act 1894. Key provisions: (1) Social Impact Assessment (SIA) mandatory before acquisition, (2) Consent of 70% landowners needed for PPP projects, 80% for private projects, (3) Government projects exempt from consent requirement, (4) Compensation: market value multiplied by factor (1x for urban, 2x for rural) plus 100% solatium = total compensation, (5) Must also provide rehabilitation and resettlement, (6) Compensation must be paid before taking possession, (7) Multi-crop irrigated land cannot be acquired except as last resort, (8) If land not used within 5 years of possession, it must be returned, (9) Retrospective application for cases where land acquired under old Act but compensation not paid or possession not taken. Landowners can challenge acquisition in High Court under Article 226. Time limit for filing objections is 60 days from notification.",
+    "section": "General",
+    "act": "RFCTLARR Act 2013",
+    "category": "property"
+  },
+  {
+    "id": "ipc-354",
+    "title": "IPC Section 354 — Assault on Woman with Intent to Outrage Modesty",
+    "content": "Section 354 IPC deals with assault or use of criminal force on a woman with intent to outrage her modesty. Punishment: imprisonment from 1 to 5 years with fine. Section 354A — sexual harassment (unwelcome physical contact, demand for sexual favours, showing pornography, sexually coloured remarks), up to 3 years. Section 354B — assault with intent to disrobe, 3-7 years. Section 354C — voyeurism (watching or capturing woman in private act), 1-3 years for first offence, 3-7 years for repeat. Section 354D — stalking (following, monitoring, contacting despite disinterest), up to 3 years for first offence, up to 5 years for repeat. All these are cognizable, non-bailable offences. FIR should be filed immediately. If police refuse, approach the Magistrate under Section 156(3) CrPC. Evidence preservation is important — save messages, CCTV footage, witness statements.",
+    "section": "354",
+    "act": "Indian Penal Code",
+    "category": "criminal"
+  }
+]
