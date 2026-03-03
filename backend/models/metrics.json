@@ -1,0 +1,81 @@
+{
+  "total_cases": 1400,
+  "cv_accuracy": 0.9771,
+  "cv_std": 0.011,
+  "test_accuracy": 0.975,
+  "r2_score_label_encoded": 0.9691,
+  "n_features": 27,
+  "feature_names": [
+    "case_type",
+    "court_level",
+    "opposing_party",
+    "desc_length",
+    "word_count",
+    "has_evidence_keywords",
+    "evidence_strength",
+    "has_witness_keywords",
+    "witness_count_hint",
+    "has_document_keywords",
+    "document_strength",
+    "severity_score",
+    "urgency_score",
+    "has_financial_mention",
+    "party_power_imbalance",
+    "flag_first_time_offender",
+    "flag_prior_conviction",
+    "flag_self_defence",
+    "flag_mutual_consent",
+    "flag_confession",
+    "flag_delayed_fir",
+    "flag_rera_registered",
+    "flag_warranty",
+    "flag_trap_laid",
+    "flag_strong_evidence_count",
+    "flag_weak_evidence_count",
+    "rule_score"
+  ],
+  "outcome_classes": [
+    "favourable",
+    "settled",
+    "unfavourable"
+  ],
+  "outcome_distribution": {
+    "favourable": 733,
+    "settled": 212,
+    "unfavourable": 455
+  },
+  "per_class": {
+    "favourable": {
+      "precision": 0.98,
+      "recall": 1.0,
+      "f1": 0.99
+    },
+    "settled": {
+      "precision": 1.0,
+      "recall": 0.833,
+      "f1": 0.909
+    },
+    "unfavourable": {
+      "precision": 0.958,
+      "recall": 1.0,
+      "f1": 0.978
+    }
+  },
+  "confusion_matrix": [
+    [
+      147,
+      0,
+      0
+    ],
+    [
+      3,
+      35,
+      4
+    ],
+    [
+      0,
+      0,
+      91
+    ]
+  ]
+}
