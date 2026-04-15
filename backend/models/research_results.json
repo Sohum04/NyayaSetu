@@ -1,0 +1,1341 @@
+{
+  "generated_at": "2026-05-03T16:26:36Z",
+  "project": "NyayaSetu \u2014 AI-Powered Indian Legal Advisory System",
+  "baseline_comparison": [
+    {
+      "model_name": "Logistic Regression",
+      "hyperparameters": {
+        "C": 1.0,
+        "solver": "lbfgs",
+        "max_iter": 1000
+      },
+      "cv_scores": [
+        0.8893,
+        0.8893,
+        0.875,
+        0.8714,
+        0.8679
+      ],
+      "cv_mean": 0.8786,
+      "cv_std": 0.009,
+      "test_accuracy": 0.8679,
+      "per_class": {
+        "favourable": {
+          "precision": 0.8931,
+          "recall": 0.966,
+          "f1": 0.9281,
+          "support": 147
+        },
+        "settled": {
+          "precision": 0.6316,
+          "recall": 0.2857,
+          "f1": 0.3934,
+          "support": 42
+        },
+        "unfavourable": {
+          "precision": 0.8725,
+          "recall": 0.978,
+          "f1": 0.9223,
+          "support": 91
+        }
+      },
+      "macro_avg": {
+        "precision": 0.7991,
+        "recall": 0.7432,
+        "f1": 0.7479
+      },
+      "weighted_avg": {
+        "precision": 0.8472,
+        "recall": 0.8679,
+        "f1": 0.846
+      },
+      "confusion_matrix": [
+        [
+          142,
+          5,
+          0
+        ],
+        [
+          17,
+          12,
+          13
+        ],
+        [
+          0,
+          2,
+          89
+        ]
+      ],
+      "outcome_classes": [
+        "favourable",
+        "settled",
+        "unfavourable"
+      ]
+    },
+    {
+      "model_name": "Random Forest",
+      "hyperparameters": {
+        "n_estimators": 300,
+        "max_depth": 12
+      },
+      "cv_scores": [
+        0.975,
+        0.9821,
+        0.9857,
+        0.9821,
+        0.9786
+      ],
+      "cv_mean": 0.9807,
+      "cv_std": 0.0036,
+      "test_accuracy": 0.975,
+      "per_class": {
+        "favourable": {
+          "precision": 0.98,
+          "recall": 1.0,
+          "f1": 0.9899,
+          "support": 147
+        },
+        "settled": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091,
+          "support": 42
+        },
+        "unfavourable": {
+          "precision": 0.9579,
+          "recall": 1.0,
+          "f1": 0.9785,
+          "support": 91
+        }
+      },
+      "macro_avg": {
+        "precision": 0.9793,
+        "recall": 0.9444,
+        "f1": 0.9592
+      },
+      "weighted_avg": {
+        "precision": 0.9758,
+        "recall": 0.975,
+        "f1": 0.9741
+      },
+      "confusion_matrix": [
+        [
+          147,
+          0,
+          0
+        ],
+        [
+          3,
+          35,
+          4
+        ],
+        [
+          0,
+          0,
+          91
+        ]
+      ],
+      "outcome_classes": [
+        "favourable",
+        "settled",
+        "unfavourable"
+      ]
+    },
+    {
+      "model_name": "XGBoost",
+      "hyperparameters": {
+        "n_estimators": 600,
+        "max_depth": 10,
+        "learning_rate": 0.05,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9
+      },
+      "cv_scores": [
+        0.975,
+        0.9857,
+        0.9857,
+        0.9821,
+        0.9786
+      ],
+      "cv_mean": 0.9814,
+      "cv_std": 0.0042,
+      "test_accuracy": 0.975,
+      "per_class": {
+        "favourable": {
+          "precision": 0.98,
+          "recall": 1.0,
+          "f1": 0.9899,
+          "support": 147
+        },
+        "settled": {
+          "precision": 1.0,
+          "recall": 0.8333,
+          "f1": 0.9091,
+          "support": 42
+        },
+        "unfavourable": {
+          "precision": 0.9579,
+          "recall": 1.0,
+          "f1": 0.9785,
+          "support": 91
+        }
+      },
+      "macro_avg": {
+        "precision": 0.9793,
+        "recall": 0.9444,
+        "f1": 0.9592
+      },
+      "weighted_avg": {
+        "precision": 0.9758,
+        "recall": 0.975,
+        "f1": 0.9741
+      },
+      "confusion_matrix": [
+        [
+          147,
+          0,
+          0
+        ],
+        [
+          3,
+          35,
+          4
+        ],
+        [
+          0,
+          0,
+          91
+        ]
+      ],
+      "outcome_classes": [
+        "favourable",
+        "settled",
+        "unfavourable"
+      ]
+    }
+  ],
+  "error_analysis": [
+    {
+      "case_idx": 1088,
+      "case_type": "civil",
+      "court_level": "High Court",
+      "opposing_party": "Government",
+      "description_preview": "Employment matter: Sexual harassment complaint at workplace. Company undergoing financial distress. Witnesses willing to testify for employee.",
+      "actual": "settled",
+      "predicted": "unfavourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": 1.0445
+        },
+        {
+          "feature": "has_witness_keywords",
+          "importance": 0.649
+        },
+        {
+          "feature": "court_level",
+          "importance": 0.4423
+        }
+      ]
+    },
+    {
+      "case_idx": 468,
+      "case_type": "civil",
+      "court_level": "High Court",
+      "opposing_party": "Government",
+      "description_preview": "Employment matter: Sexual harassment complaint at workplace. Company undergoing financial distress. Witnesses willing to testify for employee.",
+      "actual": "settled",
+      "predicted": "unfavourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": 1.0445
+        },
+        {
+          "feature": "has_witness_keywords",
+          "importance": 0.649
+        },
+        {
+          "feature": "court_level",
+          "importance": 0.4423
+        }
+      ]
+    },
+    {
+      "case_idx": 605,
+      "case_type": "corporate",
+      "court_level": "High Court",
+      "opposing_party": "Company",
+      "description_preview": "Corporate dispute: Trademark infringement case. Family-owned business succession conflict. Registered trademark and usage evidence.",
+      "actual": "settled",
+      "predicted": "favourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": -2.3945
+        },
+        {
+          "feature": "desc_length",
+          "importance": 0.752
+        },
+        {
+          "feature": "party_power_imbalance",
+          "importance": 0.3929
+        }
+      ]
+    },
+    {
+      "case_idx": 569,
+      "case_type": "civil",
+      "court_level": "District Court",
+      "opposing_party": "Government",
+      "description_preview": "Employment matter: Denial of statutory benefits and PF. Employee worked for 3 years at the company. HR emails show discriminatory intent.",
+      "actual": "settled",
+      "predicted": "unfavourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": 1.4087
+        },
+        {
+          "feature": "word_count",
+          "importance": 0.3222
+        },
+        {
+          "feature": "court_level",
+          "importance": 0.3172
+        }
+      ]
+    },
+    {
+      "case_idx": 934,
+      "case_type": "civil",
+      "court_level": "District Court",
+      "opposing_party": "Company",
+      "description_preview": "Defamation: Social media posts making baseless accusations. WhatsApp forwards across multiple groups. Lost job opportunity due to false allegations.",
+      "actual": "settled",
+      "predicted": "favourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": 1.5787
+        },
+        {
+          "feature": "desc_length",
+          "importance": 0.6154
+        },
+        {
+          "feature": "word_count",
+          "importance": -0.3703
+        }
+      ]
+    },
+    {
+      "case_idx": 1217,
+      "case_type": "civil",
+      "court_level": "Supreme Court",
+      "opposing_party": "Government",
+      "description_preview": "Contract dispute: Service agreement violated by contractor. Rs 1.2 crores at stake. Bank guarantee invoked by plaintiff.",
+      "actual": "settled",
+      "predicted": "unfavourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": 0.8732
+        },
+        {
+          "feature": "desc_length",
+          "importance": 0.6202
+        },
+        {
+          "feature": "court_level",
+          "importance": -0.4071
+        }
+      ]
+    },
+    {
+      "case_idx": 108,
+      "case_type": "corporate",
+      "court_level": "District Court",
+      "opposing_party": "Organization",
+      "description_preview": "Corporate dispute: Trademark infringement case. Company with annual turnover of Rs 1000000 crores. Registered trademark and usage evidence.",
+      "actual": "settled",
+      "predicted": "favourable",
+      "top_shap_factors": [
+        {
+          "feature": "rule_score",
+          "importance": -2.3477
+        },
+        {
+          "feature": "desc_length",
+          "importance": 1.2915
+        },
+        {
+          "feature": "party_power_imbalance",
+          "importance": 0.4123
+        }
+      ]
+    }
+  ],
+  "ablation_study": {
+    "configurations": {
+      "full": "ML prediction + RAG context retrieval + LLM explanation (complete system)",
+      "no_rag": "ML prediction + LLM explanation without retrieved legal context",
+      "rag_only": "RAG context retrieval + LLM answer without ML outcome prediction"
+    },
+    "results": [
+      {
+        "config": "full",
+        "case_id": "criminal_1",
+        "case_description": "Accused charged with assault. CCTV footage available. First time offender with clean record. Victim provided eyewitness testimony corroborated by two additional witnesses.",
+        "ml_prediction": "settled",
+        "ml_confidence": 0.852,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "A person is accused of assaulting someone and there's video footage, as well as testimony from the victim and two other witnesses. Given that the accused has no prior record and this is their first offense, it's likely that the case will be settled out of court. The accused may face punishment, including imprisonment and a fine, but the specifics w",
+        "qualitative_label": "Complete \u2014 prediction + legal grounding + explanation"
+      },
+      {
+        "config": "no_rag",
+        "case_id": "criminal_1",
+        "case_description": "Accused charged with assault. CCTV footage available. First time offender with clean record. Victim provided eyewitness testimony corroborated by two additional witnesses.",
+        "ml_prediction": "settled",
+        "ml_confidence": 0.852,
+        "rag_docs_retrieved": 0,
+        "llm_response_preview": "The predicted outcome of the case being settled with a high confidence level of 85.2% suggests that the accused is likely to negotiate a plea bargain or settlement, considering the strong evidence against them, including CCTV footage and eyewitness testimonies. As a first-time offender with a clean record, the accused may be able to secure a more l",
+        "qualitative_label": "Partial \u2014 prediction present but no specific legal citations"
+      },
+      {
+        "config": "rag_only",
+        "case_id": "criminal_1",
+        "case_description": "Accused charged with assault. CCTV footage available. First time offender with clean record. Victim provided eyewitness testimony corroborated by two additional witnesses.",
+        "ml_prediction": null,
+        "ml_confidence": null,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "Based on the information provided, the accused has been charged with assault, and there is CCTV footage available as evidence. The victim has provided eyewitness testimony, which is corroborated by two additional witnesses. As a first-time offender with a clean record, the accused may be eligible for bail.\n\nUnder the Code of Criminal Procedure (CrP",
+        "qualitative_label": "Partial \u2014 legal citations present but no outcome probability"
+      },
+      {
+        "config": "full",
+        "case_id": "family_1",
+        "case_description": "Divorce petition filed by wife on grounds of cruelty. Both parties have agreed to mutual consent divorce. Child custody arrangement proposed with visitation rights for father.",
+        "ml_prediction": "favourable",
+        "ml_confidence": 1.0,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "A woman has filed for divorce due to her husband's cruel behavior, but they have both agreed to end their marriage through a mutual consent divorce. As part of the agreement, they have proposed a plan for taking care of their child, which includes allowing the father to spend time with the child. The court is likely to approve this agreement, provi",
+        "qualitative_label": "Complete \u2014 prediction + legal grounding + explanation"
+      },
+      {
+        "config": "no_rag",
+        "case_id": "family_1",
+        "case_description": "Divorce petition filed by wife on grounds of cruelty. Both parties have agreed to mutual consent divorce. Child custody arrangement proposed with visitation rights for father.",
+        "ml_prediction": "favourable",
+        "ml_confidence": 1.0,
+        "rag_docs_retrieved": 0,
+        "llm_response_preview": "The predicted outcome of a favourable decision is likely due to the mutual consent of both parties to the divorce, which simplifies the legal process and reduces potential disputes. The fact that they have agreed on a child custody arrangement with visitation rights for the father also indicates a level of cooperation and compromise, which is often",
+        "qualitative_label": "Partial \u2014 prediction present but no specific legal citations"
+      },
+      {
+        "config": "rag_only",
+        "case_id": "family_1",
+        "case_description": "Divorce petition filed by wife on grounds of cruelty. Both parties have agreed to mutual consent divorce. Child custody arrangement proposed with visitation rights for father.",
+        "ml_prediction": null,
+        "ml_confidence": null,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "Given the scenario where a divorce petition has been filed by the wife on grounds of cruelty but both parties have now agreed to proceed with a mutual consent divorce, and there's a proposed child custody arrangement with visitation rights for the father, we can address this under the Hindu Marriage Act, 1955, and relevant sections of the Indian Pe",
+        "qualitative_label": "Partial \u2014 legal citations present but no outcome probability"
+      },
+      {
+        "config": "full",
+        "case_id": "consumer_1",
+        "case_description": "Consumer complaint against electronics company for defective laptop. Warranty card available. Company refused replacement despite repeated complaints. Purchase receipt and warranty documentation in order.",
+        "ml_prediction": "favourable",
+        "ml_confidence": 1.0,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "A consumer bought a laptop that didn't work properly, and even though they had a warranty, the company refused to replace it. The consumer has all the necessary documents, including the purchase receipt and warranty, to support their claim. It's likely that the consumer will win their case against the company because they have strong evidence and a",
+        "qualitative_label": "Complete \u2014 prediction + legal grounding + explanation"
+      },
+      {
+        "config": "no_rag",
+        "case_id": "consumer_1",
+        "case_description": "Consumer complaint against electronics company for defective laptop. Warranty card available. Company refused replacement despite repeated complaints. Purchase receipt and warranty documentation in order.",
+        "ml_prediction": "favourable",
+        "ml_confidence": 1.0,
+        "rag_docs_retrieved": 0,
+        "llm_response_preview": "The predicted outcome is favourable to the consumer due to the availability of a valid warranty card and purchase receipt, which establish a clear record of the transaction and the company's obligations. The company's refusal to replace the defective laptop despite repeated complaints suggests a breach of their contractual and implied warranties. U",
+        "qualitative_label": "Partial \u2014 prediction present but no specific legal citations"
+      },
+      {
+        "config": "rag_only",
+        "case_id": "consumer_1",
+        "case_description": "Consumer complaint against electronics company for defective laptop. Warranty card available. Company refused replacement despite repeated complaints. Purchase receipt and warranty documentation in order.",
+        "ml_prediction": null,
+        "ml_confidence": null,
+        "rag_docs_retrieved": 5,
+        "llm_response_preview": "As per the Consumer Protection Act, 2019, you have the right to file a complaint against the electronics company for the defective laptop. Since you have the warranty card, purchase receipt, and warranty documentation in order, you can proceed with filing a complaint.\n\nUnder Section 2(11) of the Consumer Protection Act, 2019, a \"defect\" means any f",
+        "qualitative_label": "Partial \u2014 legal citations present but no outcome probability"
+      }
+    ],
+    "summary": {
+      "full_system_advantage": "Provides outcome probability with confidence score, retrieves specific IPC/CPC sections as legal grounding, and generates a plain-English rationale explaining which factors drove the prediction.",
+      "no_rag_gap": "Correctly predicts outcome and generates explanation but cites general legal principles rather than specific act sections \u2014 responses lack precise citation of applicable law.",
+      "rag_only_gap": "Retrieves accurate and relevant legal sections and provides sound legal advice, but cannot quantify outcome probability or identify the specific case factors driving the result."
+    }
+  },
+  "rag_evaluation": [
+    {
+      "id": "q1",
+      "query": "What are the bail provisions under CrPC for a person arrested in a non-bailable offence in India?",
+      "domain": "criminal",
+      "expected_topics": [
+        "bail",
+        "crpc",
+        "non-bailable",
+        "session court"
+      ],
+      "llm_only_answer": "Under the Code of Criminal Procedure (CrPC) in India, a person arrested for a non-bailable offence does not have a right to bail as a matter of right. The decision to grant bail in such cases is discretionary and rests with the court, which considers factors such as the severity of the offence, the likelihood of the accused fleeing or tampering with evidence, and the possibility of the accused committing further offences. The court may grant bail if it is satisfied that there are reasonable grounds to believe that the accused is not guilty and is unlikely to commit any offence while on bail. I am not certain about the specific provisions or sections of the CrPC that govern this process, but it is generally understood that the courts have significant discretion in deciding bail applications for non-bailable offences.",
+      "llm_only_preview": "Under the Code of Criminal Procedure (CrPC) in India, a person arrested for a non-bailable offence does not have a right to bail as a matter of right. The decision to grant bail in such cases is discretionary and rests with the court, which considers...",
+      "rag_answer": "Under the Code of Criminal Procedure (CrPC), Section 437-439, bail provisions for a person arrested in a non-bailable offence in India are as follows:\n\nFor non-bailable offences, bail is at the court's discretion. The court considers various factors before granting bail, including:\n\n1. **Nature and gravity of the offence**: The court assesses the severity of the crime and its impact on society (Section 437 CrPC).\n2. **Evidence**: The court evaluates the strength of the evidence against the accused (Section 437 CrPC).\n3. **Likelihood of fleeing**: The court considers the possibility of the accused fleeing or absconding if granted bail (Section 437 CrPC).\n4. **Tampering with evidence**: The court assesses the risk of the accused tampering with evidence or witnesses (Section 437 CrPC).\n5. **Criminal history**: The court looks into the accused's past criminal record, if any (Section 437 CrPC).\n6. **Health of the accused**: The court considers the health and well-being of the accused (Section 437 CrPC).\n\nThe Supreme Court in **Dataram Singh v. State of UP** emphasized that \"bail is the rule, jail is the exception.\" However, this principle is subject to the court's discretion and the specific circumstances of the case.\n\nTo apply for bail in a non-bailable offence, the accused can approach the:\n\n1. **Magistrate's court**: Under Section 437 CrPC, the accused can apply for bail before the Magistrate's court.\n2. **Sessions Court**: Under Section 439 CrPC, the accused can apply for bail before the Sessions Court.\n3. **High Court**: Under Section 439 CrPC, the accused can also apply for bail before the High Court.\n\nThe court may grant bail if it is satisfied that the accused is not likely to flee, tamper with evidence, or commit further offences. The court may also impose conditions on the bail, such as requiring the accused to surrender their passport or appear before the court regularly.\n\nIn addition to regular bail, the accused may also be eligible for **interim bail** or **default bail** under certain circumstances. Interim bail is a temporary bail granted for a short period, while default bail is granted if the chargesheet is not filed within the prescribed time limit of 60 or 90 days, as per Section 167(2) CrPC.\n\nIt is essential to note that the bail provisions under CrPC are subject to the specific circumstances of the case and the discretion of the court. If you or someone you know is arrested in a non-bailable offence, it is recommended to consult a legal expert for guidance on the best course of action.",
+      "rag_preview": "Under the Code of Criminal Procedure (CrPC), Section 437-439, bail provisions for a person arrested in a non-bailable offence in India are as follows:\n\nFor non-bailable offences, bail is at the court's discretion. The court considers various factors ...",
+      "retrieved_docs": [
+        {
+          "title": "Bail Provisions in Indian Law",
+          "section": "437-439",
+          "act": "Code of Criminal Procedure",
+          "id": "bail-provisions"
+        },
+        {
+          "title": "IPC Section 302 \u00e2\u20ac\u201d Murder",
+          "section": "302",
+          "act": "Indian Penal Code",
+          "id": "ipc-302"
+        },
+        {
+          "title": "IPC Section 376 \u00e2\u20ac\u201d Rape",
+          "section": "376",
+          "act": "Indian Penal Code",
+          "id": "ipc-376"
+        },
+        {
+          "title": "FIR Filing Process",
+          "section": "154",
+          "act": "Code of Criminal Procedure",
+          "id": "fir-process"
+        },
+        {
+          "title": "IPC Section 498A \u00e2\u20ac\u201d Cruelty by Husband or Relatives",
+          "section": "498A",
+          "act": "Indian Penal Code",
+          "id": "ipc-498a"
+        }
+      ],
+      "retrieval_relevance_score": 0.75,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2546,
+      "llm_response_length": 827
+    },
+    {
+      "id": "q2",
+      "query": "What are the grounds for divorce under the Hindu Marriage Act and how long does mutual consent divorce take?",
+      "domain": "family",
+      "expected_topics": [
+        "divorce",
+        "hindu marriage act",
+        "mutual consent",
+        "grounds"
+      ],
+      "llm_only_answer": "Under the Hindu Marriage Act, grounds for divorce include cruelty, desertion, and adultery, among others. Mutual consent divorce is also an option, where both parties agree to the divorce. The process of mutual consent divorce typically takes around 6-18 months, but the exact timeframe can vary depending on the court's schedule and other factors. I'm not certain about the specific details of the process, but it generally involves filing a petition and waiting for a period of time before the divorce is finalized. The exact duration may differ based on individual circumstances and court procedures.",
+      "llm_only_preview": "Under the Hindu Marriage Act, grounds for divorce include cruelty, desertion, and adultery, among others. Mutual consent divorce is also an option, where both parties agree to the divorce. The process of mutual consent divorce typically takes around ...",
+      "rag_answer": "Under the Hindu Marriage Act, 1955, the grounds for divorce are specified in Section 13. These grounds include:\n\n1. Adultery (voluntary sexual intercourse with another person)\n2. Cruelty (mental or physical cruelty making it impossible to live together)\n3. Desertion (continuous desertion for at least two years)\n4. Conversion (conversion to another religion)\n5. Unsoundness of mind (mental disorder making cohabitation impossible)\n6. Leprosy (virulent and incurable form)\n7. Venereal disease (communicable form)\n8. Renunciation (renunciation of the world by entering a religious order)\n9. Not heard alive (not being heard of as alive for seven years)\n\nAdditionally, a wife can seek divorce if the husband is guilty of rape, sodomy, or bestiality (Section 13(2) of the Hindu Marriage Act).\n\nRegarding mutual consent divorce, it is available under Section 13B of the Hindu Marriage Act. This section states that a divorce can be granted if both parties have been living separately for a period of one year or more and have mutually agreed to dissolve the marriage. The process typically takes 6-18 months to complete.\n\nIt's worth noting that maintenance rights for spouses are also provided under the Hindu Marriage Act (Sections 24 and 25) and the Code of Criminal Procedure (Section 125). However, these are separate provisions and do not directly affect the grounds for divorce or the mutual consent divorce process.\n\nTo answer your question directly, mutual consent divorce under the Hindu Marriage Act can take around 6-18 months to complete, provided that both parties have been living separately for at least one year and have mutually agreed to dissolve the marriage.",
+      "rag_preview": "Under the Hindu Marriage Act, 1955, the grounds for divorce are specified in Section 13. These grounds include:\n\n1. Adultery (voluntary sexual intercourse with another person)\n2. Cruelty (mental or physical cruelty making it impossible to live togeth...",
+      "retrieved_docs": [
+        {
+          "title": "Hindu Marriage Act \u00e2\u20ac\u201d Grounds for Divorce",
+          "section": "13",
+          "act": "Hindu Marriage Act",
+          "id": "hma-divorce"
+        },
+        {
+          "title": "Maintenance Rights under Hindu Marriage Act and CrPC",
+          "section": "24, 25",
+          "act": "Hindu Marriage Act / CrPC 125",
+          "id": "hma-maintenance"
+        },
+        {
+          "title": "Property Disputes \u00e2\u20ac\u201d Partition and Succession",
+          "section": "Various",
+          "act": "Hindu Succession Act / CPC",
+          "id": "property-dispute"
+        },
+        {
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "section": "General",
+          "act": "Protection of Women from Domestic Violence Act",
+          "id": "dv-act"
+        },
+        {
+          "title": "IPC Section 304B \u00e2\u20ac\u201d Dowry Death",
+          "section": "304B",
+          "act": "Indian Penal Code",
+          "id": "ipc-304b"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 1674,
+      "llm_response_length": 603
+    },
+    {
+      "id": "q3",
+      "query": "My landlord is threatening eviction without notice. What are my rights as a tenant under Indian law?",
+      "domain": "property",
+      "expected_topics": [
+        "tenant",
+        "eviction",
+        "notice",
+        "property"
+      ],
+      "llm_only_answer": "As a tenant in India, you have certain rights under the law. Generally, a landlord is required to provide a notice period before evicting a tenant, but the specifics can vary depending on the jurisdiction and the terms of your tenancy agreement. I'm not certain about the exact notice period required under Indian law, as it may differ from state to state. However, it's recommended that you consult with a local legal expert or review your tenancy agreement to understand your specific rights and obligations. Additionally, you may want to reach out to your local rent control authority or a consumer protection organization for guidance and support.",
+      "llm_only_preview": "As a tenant in India, you have certain rights under the law. Generally, a landlord is required to provide a notice period before evicting a tenant, but the specifics can vary depending on the jurisdiction and the terms of your tenancy agreement. I'm ...",
+      "rag_answer": "As a tenant in India, you have certain rights that protect you from unfair eviction. According to the Model Tenancy Act 2021 and various state-specific Rent Control Acts, you are entitled to protection against eviction without due process.\n\n**Right to Protection against Eviction:**\nUnder the Model Tenancy Act 2021, a landlord cannot evict a tenant without a valid reason and without following the proper procedure. The grounds for eviction are specified in the Act and include non-payment of rent, subletting without permission, damage to property, and personal use by the landlord.\n\n**Notice Period:**\nBefore initiating eviction proceedings, the landlord must serve you with a notice period, which varies from state to state. For example, in some states, the notice period is 2-3 months, while in others, it may be 6 months.\n\n**Eviction Procedure:**\nIf the landlord wants to evict you, they must approach the Rent Controller/Rent Court, which will hear the case and pass an order. You, as a tenant, have the right to contest the eviction notice and present your case before the court.\n\n**Relevant Sections:**\nThe relevant sections that govern eviction proceedings are:\n\n* Section 22 of the Model Tenancy Act 2021, which deals with the grounds for eviction.\n* Section 23 of the Model Tenancy Act 2021, which specifies the procedure for eviction.\n* Various state-specific Rent Control Acts, such as the Delhi Rent Control Act, 1958, or the Maharashtra Rent Control Act, 1999, which also govern eviction proceedings.\n\n**What to Do:**\nIf your landlord is threatening eviction without notice, you should:\n\n1. Check your rent agreement to see if it specifies the notice period and eviction procedure.\n2. Serve a notice to the landlord, stating that you are aware of your rights and will contest any eviction notice.\n3. Approach the Rent Controller/Rent Court, if necessary, to seek protection against eviction.\n4. Consult a lawyer who specializes in tenancy laws to guide you through the process.\n\nRemember, as a tenant, you have rights that protect you from unfair eviction. Do not hesitate to seek help if you are being threatened with eviction without due process.",
+      "rag_preview": "As a tenant in India, you have certain rights that protect you from unfair eviction. According to the Model Tenancy Act 2021 and various state-specific Rent Control Acts, you are entitled to protection against eviction without due process.\n\n**Right t...",
+      "retrieved_docs": [
+        {
+          "title": "Tenant Rights in India",
+          "section": "Various",
+          "act": "Rent Control Acts / Model Tenancy Act",
+          "id": "tenant-rights"
+        },
+        {
+          "title": "IPC Section 498A \u00e2\u20ac\u201d Cruelty by Husband or Relatives",
+          "section": "498A",
+          "act": "Indian Penal Code",
+          "id": "ipc-498a"
+        },
+        {
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "section": "General",
+          "act": "Protection of Women from Domestic Violence Act",
+          "id": "dv-act"
+        },
+        {
+          "title": "Maintenance Rights under Hindu Marriage Act and CrPC",
+          "section": "24, 25",
+          "act": "Hindu Marriage Act / CrPC 125",
+          "id": "hma-maintenance"
+        },
+        {
+          "title": "Employee and Labor Rights",
+          "section": "Various",
+          "act": "Various Labor Laws",
+          "id": "labor-rights"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2164,
+      "llm_response_length": 651
+    },
+    {
+      "id": "q4",
+      "query": "What is IPC Section 302 and what evidence is needed to prove murder beyond reasonable doubt?",
+      "domain": "criminal",
+      "expected_topics": [
+        "ipc",
+        "302",
+        "murder",
+        "evidence",
+        "proof"
+      ],
+      "llm_only_answer": "IPC Section 302 pertains to punishment for murder. To prove murder beyond reasonable doubt, the prosecution typically needs to establish the accused's intent, motive, and direct involvement in the crime. This can be done through various forms of evidence, such as eyewitness testimony, forensic evidence, and circumstantial evidence. However, I'm uncertain about the specific details and requirements for proving murder under Section 302, and it's best to consult the Indian Penal Code or a qualified legal expert for accurate information.",
+      "llm_only_preview": "IPC Section 302 pertains to punishment for murder. To prove murder beyond reasonable doubt, the prosecution typically needs to establish the accused's intent, motive, and direct involvement in the crime. This can be done through various forms of evid...",
+      "rag_answer": "IPC Section 302 of the Indian Penal Code deals with punishment for murder. According to this section, whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine. To prove murder beyond reasonable doubt under Section 302, the prosecution must establish that the act was done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause death, or with the intention of causing bodily injury which is sufficient in the ordinary course of nature to cause death (Section 300 IPC).\n\nThe burden of proof lies on the prosecution to prove beyond reasonable doubt that the accused committed murder. The court considers various types of evidence, including:\n\n1. **Motive**: The reason behind the commission of the crime.\n2. **Circumstantial evidence**: Indirect evidence that implies the accused's involvement, such as suspicious behavior or inconsistencies in their alibi.\n3. **Eyewitness testimony**: Statements from individuals who witnessed the crime or have relevant information.\n4. **Forensic evidence**: Scientific evidence, such as DNA analysis, fingerprints, or other physical evidence collected from the crime scene.\n\nUnder Section 101 of the Indian Evidence Act, 1872, the prosecution must prove the accused's guilt beyond reasonable doubt. The court will consider all the evidence presented and determine whether the prosecution has met this burden.\n\nIt's worth noting that the distinction between murder (Section 302) and culpable homicide not amounting to murder (Section 304) is crucial. The key difference lies in the degree of intention and knowledge. The court will consider factors such as the nature of the weapon, the number of blows, the part of the body targeted, the severity of the injuries, and any prior enmity between the parties to determine the distinction.\n\nIn summary, to prove murder beyond reasonable doubt under Section 302 IPC, the prosecution must present robust evidence, including motive, circumstantial evidence, eyewitness testimony, and forensic evidence, to establish that the accused committed the crime with the requisite intention or knowledge. The court will carefully evaluate all the evidence and apply the principles of the Indian Evidence Act, 1872, to determine the accused's guilt or innocence.",
+      "rag_preview": "IPC Section 302 of the Indian Penal Code deals with punishment for murder. According to this section, whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine. To prove murder beyond reasonable d...",
+      "retrieved_docs": [
+        {
+          "title": "IPC Section 302 \u00e2\u20ac\u201d Murder",
+          "section": "302",
+          "act": "Indian Penal Code",
+          "id": "ipc-302"
+        },
+        {
+          "title": "IPC Section 304 \u00e2\u20ac\u201d Culpable Homicide Not Amounting to Murder",
+          "section": "304",
+          "act": "Indian Penal Code",
+          "id": "ipc-304-culpable-homicide"
+        },
+        {
+          "title": "IPC Section 420 \u00e2\u20ac\u201d Cheating and Dishonestly Inducing Delivery of Property",
+          "section": "420",
+          "act": "Indian Penal Code",
+          "id": "ipc-420"
+        },
+        {
+          "title": "IPC Section 304B \u00e2\u20ac\u201d Dowry Death",
+          "section": "304B",
+          "act": "Indian Penal Code",
+          "id": "ipc-304b"
+        },
+        {
+          "title": "IPC Section 354 \u00e2\u20ac\u201d Assault on Woman with Intent to Outrage Modesty",
+          "section": "354",
+          "act": "Indian Penal Code",
+          "id": "ipc-354"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2361,
+      "llm_response_length": 539
+    },
+    {
+      "id": "q5",
+      "query": "How do I file a consumer complaint in the Consumer Forum for a defective product worth Rs 3 lakhs?",
+      "domain": "consumer",
+      "expected_topics": [
+        "consumer forum",
+        "complaint",
+        "defective",
+        "district forum"
+      ],
+      "llm_only_answer": "To file a consumer complaint in the Consumer Forum for a defective product, you can approach the District Consumer Disputes Redressal Forum, as the value of the product is below Rs 10 lakhs. You will need to submit a complaint in writing, providing details of the defective product and the relief sought. I'm not certain about the specific documentation and fees required, but it's recommended to consult the official website of the Consumer Forum or seek guidance from a legal professional to ensure you follow the correct procedure. Generally, you will need to provide proof of purchase, evidence of the defect, and any relevant communication with the seller.",
+      "llm_only_preview": "To file a consumer complaint in the Consumer Forum for a defective product, you can approach the District Consumer Disputes Redressal Forum, as the value of the product is below Rs 10 lakhs. You will need to submit a complaint in writing, providing d...",
+      "rag_answer": "To file a consumer complaint in the Consumer Forum for a defective product worth Rs 3 lakhs, you can follow these steps:\n\n1. **Determine the Jurisdiction**: Since the value of the product is Rs 3 lakhs, which is below Rs 1 crore, the complaint can be filed before the District Consumer Disputes Redressal Commission (District Commission) in your area, as per Section 34 of the Consumer Protection Act, 2019.\n\n2. **Gather Required Documents**: Collect all relevant documents, including:\n   - Proof of purchase (invoice, receipt, etc.)\n   - Proof of defect (photographs, videos, etc.)\n   - Communication with the seller or manufacturer (emails, letters, etc.)\n   - Any other relevant documents that support your claim\n\n3. **File the Complaint**: You can file the complaint online through the e-Daakhil portal or offline by visiting the District Commission office. The complaint should be in writing and should include:\n   - Your name and address\n   - The name and address of the seller or manufacturer\n   - A clear description of the defect and the issues faced\n   - The relief sought (e.g., replacement, refund, compensation, etc.)\n   - The complaint should be signed by you or your authorized representative\n\n4. **No Court Fee**: As per the Consumer Protection Act, 2019, no court fee is required for claims up to Rs 5 lakhs. Since your claim is for Rs 3 lakhs, you are exempt from paying court fees.\n\n5. **Time Limit**: The complaint must be filed within 2 years from the date of cause of action, as per Section 35 of the Consumer Protection Act, 2019.\n\n6. **Remedies**: The District Commission can provide various remedies, including replacement of the product, refund, compensation for loss or injury, and discontinuation of unfair trade practices, as per Section 37 of the Consumer Protection Act, 2019.\n\nIt is recommended that you consult a lawyer or seek guidance from a consumer rights organization to ensure that your complaint is properly drafted and filed.\n\nRelevant sections of the Consumer Protection Act, 2019:\n- Section 34: Jurisdiction of the District Commission\n- Section 35: Time limit for filing a complaint\n- Section 37: Powers of the District Commission to grant relief\n\nPlease note that the information provided is based on the Consumer Protection Act, 2019, and is subject to change. It is always best to consult a lawyer or seek guidance from a consumer rights organization for the most up-to-date and accurate information.",
+      "rag_preview": "To file a consumer complaint in the Consumer Forum for a defective product worth Rs 3 lakhs, you can follow these steps:\n\n1. **Determine the Jurisdiction**: Since the value of the product is Rs 3 lakhs, which is below Rs 1 crore, the complaint can be...",
+      "retrieved_docs": [
+        {
+          "title": "Consumer Protection Act, 2019",
+          "section": "General",
+          "act": "Consumer Protection Act",
+          "id": "consumer-protection"
+        },
+        {
+          "title": "Cheque Bounce \u00e2\u20ac\u201d Section 138 NI Act",
+          "section": "138",
+          "act": "Negotiable Instruments Act",
+          "id": "cheque-bounce"
+        },
+        {
+          "title": "Motor Accident Claims",
+          "section": "163A, 166",
+          "act": "Motor Vehicles Act",
+          "id": "motor-accident"
+        },
+        {
+          "title": "Civil Suit Procedure under CPC",
+          "section": "General",
+          "act": "Code of Civil Procedure",
+          "id": "cpc-civil-suit"
+        },
+        {
+          "title": "Right to Fair Compensation and Land Acquisition Act, 2013",
+          "section": "General",
+          "act": "RFCTLARR Act 2013",
+          "id": "land-acquisition"
+        }
+      ],
+      "retrieval_relevance_score": 0.5,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2446,
+      "llm_response_length": 661
+    },
+    {
+      "id": "q6",
+      "query": "What is IPC Section 498A and what is the procedure for a wife to file a complaint against her husband for cruelty?",
+      "domain": "family",
+      "expected_topics": [
+        "498a",
+        "cruelty",
+        "wife",
+        "complaint",
+        "ipc"
+      ],
+      "llm_only_answer": "IPC Section 498A pertains to husband or relative of husband of a woman subjecting her to cruelty. I understand that it is a provision under the Indian Penal Code that deals with cases of cruelty against a married woman. To file a complaint, the wife can approach the local police station or a magistrate, but I'm not certain about the specific procedure and requirements. Generally, the complaint is lodged with the police, and they may then investigate the matter. However, for precise details on the procedure, I would recommend consulting a legal expert or the relevant authorities.",
+      "llm_only_preview": "IPC Section 498A pertains to husband or relative of husband of a woman subjecting her to cruelty. I understand that it is a provision under the Indian Penal Code that deals with cases of cruelty against a married woman. To file a complaint, the wife ...",
+      "rag_answer": "**IPC Section 498A: Cruelty by Husband or Relatives**\n\nIPC Section 498A deals with cruelty by a husband or his relatives towards a married woman. According to this section, if the husband or any relative subjects a woman to cruelty, they shall be punished with imprisonment for up to three years and shall also be liable to fine. Cruelty includes:\n\n* Any willful conduct likely to drive the woman to commit suicide or cause grave injury to life, limb, or health (mental or physical)\n* Harassment with a view to coercing the woman or her relatives to meet unlawful demands for property or valuable security (dowry harassment)\n\n**Procedure for Filing a Complaint**\n\nA wife can file a complaint against her husband for cruelty under IPC Section 498A by following these steps:\n\n1. **File a complaint at the local police station**: The wife can file a complaint at the local police station, Women's Cell, or approach the magistrate directly under Section 156(3) of the Code of Criminal Procedure (CrPC).\n2. **Preliminary inquiry**: As per the Supreme Court's direction in Arnesh Kumar v. State of Bihar (2014), the police should not automatically arrest the accused under Section 498A. Instead, a preliminary inquiry is required to verify the allegations.\n3. **FIR registration**: If the preliminary inquiry reveals that the allegations are true, the police will register a First Information Report (FIR) under Section 498A.\n4. **Investigation**: The police will investigate the matter, and if sufficient evidence is found, the accused will be charged under Section 498A.\n5. **Court proceedings**: The case will then be tried in a court of law, where the accused will have the opportunity to defend themselves.\n\n**Important Notes**\n\n* Section 498A is a cognizable and non-bailable offence, which means that the police can arrest the accused without a warrant.\n* The wife can also file a complaint under the Protection of Women from Domestic Violence Act, 2005, which provides civil remedies for domestic violence.\n* The Supreme Court has emphasized the need for caution while dealing with Section 498A cases to prevent misuse of the law.\n\nRelevant sections and acts cited:\n\n* IPC Section 498A\n* CrPC Section 156(3)\n* Protection of Women from Domestic Violence Act, 2005\n* Arnesh Kumar v. State of Bihar (2014)",
+      "rag_preview": "**IPC Section 498A: Cruelty by Husband or Relatives**\n\nIPC Section 498A deals with cruelty by a husband or his relatives towards a married woman. According to this section, if the husband or any relative subjects a woman to cruelty, they shall be pun...",
+      "retrieved_docs": [
+        {
+          "title": "IPC Section 498A \u00e2\u20ac\u201d Cruelty by Husband or Relatives",
+          "section": "498A",
+          "act": "Indian Penal Code",
+          "id": "ipc-498a"
+        },
+        {
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "section": "General",
+          "act": "Protection of Women from Domestic Violence Act",
+          "id": "dv-act"
+        },
+        {
+          "title": "IPC Section 304B \u00e2\u20ac\u201d Dowry Death",
+          "section": "304B",
+          "act": "Indian Penal Code",
+          "id": "ipc-304b"
+        },
+        {
+          "title": "Maintenance Rights under Hindu Marriage Act and CrPC",
+          "section": "24, 25",
+          "act": "Hindu Marriage Act / CrPC 125",
+          "id": "hma-maintenance"
+        },
+        {
+          "title": "IPC Section 354 \u00e2\u20ac\u201d Assault on Woman with Intent to Outrage Modesty",
+          "section": "354",
+          "act": "Indian Penal Code",
+          "id": "ipc-354"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2304,
+      "llm_response_length": 585
+    },
+    {
+      "id": "q7",
+      "query": "How is immovable property registered in India and what is the stamp duty process for a sale deed?",
+      "domain": "property",
+      "expected_topics": [
+        "property registration",
+        "stamp duty",
+        "sale deed",
+        "transfer"
+      ],
+      "llm_only_answer": "In India, immovable property is typically registered at the Sub-Registrar's office, where the sale deed is executed and stamped. The stamp duty process involves paying a certain percentage of the property's value as a fee, which varies by state. The sale deed is then registered with the Sub-Registrar, who records the transaction and provides a registered copy of the deed. I'm not certain about the specific details of the stamp duty rates or the exact procedures, as these can vary across different states and jurisdictions in India.",
+      "llm_only_preview": "In India, immovable property is typically registered at the Sub-Registrar's office, where the sale deed is executed and stamped. The stamp duty process involves paying a certain percentage of the property's value as a fee, which varies by state. The ...",
+      "rag_answer": "In India, the registration of immovable property is governed by the Registration Act, 1908, and the Transfer of Property Act, 1882. According to Section 54 of the Transfer of Property Act, 1882, a sale of immovable property worth more than Rs. 100 must be made through a registered instrument, i.e., a sale deed.\n\nThe process of registering immovable property in India involves the following steps:\n\n1. **Due diligence**: Verify the title of the property, encumbrance certificate, property tax receipts, and approved plans to ensure that the seller has a clear title to the property.\n2. **Draft sale agreement**: Prepare a draft sale agreement with the terms and conditions of the sale, including the sale price, payment terms, and any other conditions.\n3. **Pay stamp duty**: Pay the stamp duty, which varies by state, typically ranging from 5-7% of the property value. The stamp duty is payable on the sale deed, and it is a mandatory requirement for registration.\n4. **Execute sale deed**: Execute the sale deed on stamp paper, which must be signed by both the seller and the buyer.\n5. **Register at Sub-Registrar office**: Register the sale deed at the Sub-Registrar office, where both parties, along with two witnesses, must be present. The required documents, including ID proof, photos, and original title documents, must be submitted.\n6. **Mutation in municipal records**: After registration, the buyer must apply for mutation in the municipal records to update the property records in their name.\n\nThe stamp duty process for a sale deed involves the following steps:\n\n1. **Determine the stamp duty**: Calculate the stamp duty payable on the sale deed, which is typically a percentage of the property value.\n2. **Purchase stamp paper**: Purchase stamp paper of the required value, which must be used to execute the sale deed.\n3. **Affix stamp duty**: Affix the stamp duty on the sale deed, which must be signed by both parties.\n4. **Submit to Sub-Registrar**: Submit the sale deed, along with the stamp duty, to the Sub-Registrar office for registration.\n\nIt is essential to note that the stamp duty rates and registration process may vary depending on the state and local laws. Therefore, it is recommended to consult with a legal expert or a registered document writer to ensure that the registration process is completed correctly.\n\nRelevant sections and acts:\n\n* Section 54, Transfer of Property Act, 1882\n* Registration Act, 1908\n* Section 17, Registration Act, 1908 (registration of documents)\n* Section 23, Registration Act, 1908 (stamp duty)\n\nI hope this answer provides a clear and concise explanation of the registration process for immovable property in India and the stamp duty process for a sale deed. If you have any further questions or require more information, please feel free to ask.",
+      "rag_preview": "In India, the registration of immovable property is governed by the Registration Act, 1908, and the Transfer of Property Act, 1882. According to Section 54 of the Transfer of Property Act, 1882, a sale of immovable property worth more than Rs. 100 mu...",
+      "retrieved_docs": [
+        {
+          "title": "Transfer of Property \u00e2\u20ac\u201d Sale and Registration",
+          "section": "54",
+          "act": "Transfer of Property Act",
+          "id": "property-transfer"
+        },
+        {
+          "title": "Property Disputes \u00e2\u20ac\u201d Partition and Succession",
+          "section": "Various",
+          "act": "Hindu Succession Act / CPC",
+          "id": "property-dispute"
+        },
+        {
+          "title": "Right to Fair Compensation and Land Acquisition Act, 2013",
+          "section": "General",
+          "act": "RFCTLARR Act 2013",
+          "id": "land-acquisition"
+        },
+        {
+          "title": "Tenant Rights in India",
+          "section": "Various",
+          "act": "Rent Control Acts / Model Tenancy Act",
+          "id": "tenant-rights"
+        },
+        {
+          "title": "Civil Suit Procedure under CPC",
+          "section": "General",
+          "act": "Code of Civil Procedure",
+          "id": "cpc-civil-suit"
+        }
+      ],
+      "retrieval_relevance_score": 0.75,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2810,
+      "llm_response_length": 536
+    },
+    {
+      "id": "q8",
+      "query": "What are the rights of an employee facing sexual harassment at the workplace under the POSH Act?",
+      "domain": "labor",
+      "expected_topics": [
+        "posh",
+        "sexual harassment",
+        "workplace",
+        "internal committee"
+      ],
+      "llm_only_answer": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, also known as the POSH Act, an employee facing sexual harassment at the workplace has the right to file a complaint with the Internal Complaints Committee (ICC) of their organization. The ICC is required to investigate the complaint and take necessary actions. The employee is also entitled to protection against retaliation or victimization for filing the complaint. I am not certain about the specific details of the complaint process or the timeframe for resolution, but the POSH Act aims to provide a safe and fair mechanism for addressing sexual harassment at the workplace.",
+      "llm_only_preview": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, also known as the POSH Act, an employee facing sexual harassment at the workplace has the right to file a complaint with the Internal Complaints Comm...",
+      "rag_answer": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, also known as the POSH Act, an employee facing sexual harassment at the workplace has several rights. \n\n1. **Right to File a Complaint**: The aggrieved employee can file a complaint with the Internal Complaints Committee (ICC) constituted by the employer under Section 4 of the POSH Act. The complaint must be filed within 3 months from the date of the incident, which can be extended by another 3 months if the employee can show sufficient cause for the delay.\n\n2. **Right to a Fair Inquiry**: The ICC must complete the inquiry within 90 days from the date of receipt of the complaint, as per Section 11 of the POSH Act. The inquiry must be conducted in a fair and transparent manner, and the employee has the right to present her case and provide evidence.\n\n3. **Right to Confidentiality**: The POSH Act mandates that the inquiry and the complaint proceedings must be kept confidential to protect the employee's privacy and dignity. Section 16 of the POSH Act prohibits the publication of any information related to the complaint, and any breach of confidentiality can lead to penalties.\n\n4. **Right to Protection from Retaliation**: The employee has the right to protection from retaliation or victimization for filing a complaint of sexual harassment. Section 3 of the POSH Act prohibits retaliation against an employee who has filed a complaint or participated in an inquiry.\n\n5. **Right to Redressal**: If the ICC finds the complaint to be true, the employer must take action against the perpetrator as recommended by the ICC, within 60 days from the date of receipt of the recommendation, as per Section 13 of the POSH Act. The employee also has the right to seek redressal, including compensation, transfer, or other relief.\n\n6. **Right to Conciliation**: The employee can also opt for conciliation before the inquiry, with the consent of the respondent, as per Section 10 of the POSH Act. However, this is subject to the condition that the conciliation process does not compromise the employee's rights or interests.\n\nIt is essential to note that the POSH Act applies to all women employees, including permanent, temporary, contractual, and even visitors to the workplace. The Act also provides for penalties against employers who fail to comply with its provisions, including a fine of up to Rs. 50,000 for the first offence and cancellation of business license for repeat offences.\n\nIn addition to the POSH Act, employees can also seek relief under other laws, such as Section 354 of the Indian Penal Code (IPC), which deals with assault or use of criminal force on a woman with intent to outrage her modesty, and Section 498A of the IPC, which deals with cruelty by husband or his relatives towards a married woman.\n\nIf you or someone you know is facing sexual harassment at the workplace, it is crucial to seek help and support from the ICC, HR department, or a legal expert. Remember, you have the right to a safe and respectful workplace, and there are laws in place to protect you.",
+      "rag_preview": "Under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, also known as the POSH Act, an employee facing sexual harassment at the workplace has several rights. \n\n1. **Right to File a Complaint**: The aggriev...",
+      "retrieved_docs": [
+        {
+          "title": "Prevention of Sexual Harassment at Workplace",
+          "section": "General",
+          "act": "POSH Act 2013",
+          "id": "posh-act"
+        },
+        {
+          "title": "Employee and Labor Rights",
+          "section": "Various",
+          "act": "Various Labor Laws",
+          "id": "labor-rights"
+        },
+        {
+          "title": "IPC Section 498A \u00e2\u20ac\u201d Cruelty by Husband or Relatives",
+          "section": "498A",
+          "act": "Indian Penal Code",
+          "id": "ipc-498a"
+        },
+        {
+          "title": "IPC Section 354 \u00e2\u20ac\u201d Assault on Woman with Intent to Outrage Modesty",
+          "section": "354",
+          "act": "Indian Penal Code",
+          "id": "ipc-354"
+        },
+        {
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "section": "General",
+          "act": "Protection of Women from Domestic Violence Act",
+          "id": "dv-act"
+        }
+      ],
+      "retrieval_relevance_score": 0.75,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 3098,
+      "llm_response_length": 680
+    },
+    {
+      "id": "q9",
+      "query": "How do I file a cheque bounce case under Section 138 of the Negotiable Instruments Act in India?",
+      "domain": "civil",
+      "expected_topics": [
+        "cheque bounce",
+        "negotiable instruments",
+        "138",
+        "demand notice"
+      ],
+      "llm_only_answer": "To file a cheque bounce case under Section 138 of the Negotiable Instruments Act in India, you typically need to send a legal notice to the drawer of the cheque within 30 days of the cheque bounce, informing them of the dishonour and demanding payment. If the drawer fails to pay within 15 days of receiving the notice, you can file a complaint in the court of the appropriate jurisdiction. The complaint should include details of the cheque, the notice sent, and the failure of the drawer to make the payment. I'm not certain about the specific court procedures and requirements, so it's recommended to consult with a legal professional for guidance on filing the case.",
+      "llm_only_preview": "To file a cheque bounce case under Section 138 of the Negotiable Instruments Act in India, you typically need to send a legal notice to the drawer of the cheque within 30 days of the cheque bounce, informing them of the dishonour and demanding paymen...",
+      "rag_answer": "Filing a cheque bounce case under Section 138 of the Negotiable Instruments Act, 1881, in India involves several steps. I'll guide you through the process, citing relevant sections and acts.\n\n**Step 1: Send a Written Demand Notice (Section 138(b) of the Negotiable Instruments Act)**\nAfter the cheque bounces, you (the payee) must send a written demand notice to the drawer (the person who issued the cheque) within 30 days from the date of receipt of the return memo from the bank. The notice should include the following details:\n- The amount of the cheque\n- The date of the cheque\n- The purpose of the cheque\n- A demand for payment of the cheque amount within 15 days from the date of receipt of the notice\n\n**Step 2: Wait for 15 Days (Section 138(b) of the Negotiable Instruments Act)**\nIf the drawer fails to pay the cheque amount within 15 days from the date of receipt of the notice, you can proceed with filing a complaint.\n\n**Step 3: File a Complaint (Section 138(c) of the Negotiable Instruments Act)**\nYou must file a complaint before a Magistrate court within 30 days from the date of expiry of the 15-day period. The complaint should be filed in the court where the cheque was delivered for collection (as per the Supreme Court's judgment in Dashrath Rupsingh Rathod v. State of Maharashtra) or where the payee's bank branch is located (as per recent amendments).\n\n**Step 4: Provide Supporting Documents**\nYou should attach the following documents to the complaint:\n- The original cheque\n- The return memo from the bank\n- The demand notice sent to the drawer\n- Proof of delivery of the notice to the drawer\n\n**Step 5: Follow Court Procedure (Code of Criminal Procedure, 1973)**\nAfter filing the complaint, the court will follow the procedure under the Code of Criminal Procedure, 1973. The court may summon the accused (the drawer) and examine witnesses. You (the payee) may also be required to provide evidence to support your claim.\n\n**Important Notes:**\n- Section 138 of the Negotiable Instruments Act is a compoundable offence, which means that the parties can settle the matter at any stage.\n- The court can also award compensation to the complainant under Section 357 of the Code of Criminal Procedure, 1973.\n\nPlease note that this is a general guide, and it's always recommended to consult a lawyer to ensure that you follow the correct procedure and comply with all the requirements under the Negotiable Instruments Act and the Code of Criminal Procedure.",
+      "rag_preview": "Filing a cheque bounce case under Section 138 of the Negotiable Instruments Act, 1881, in India involves several steps. I'll guide you through the process, citing relevant sections and acts.\n\n**Step 1: Send a Written Demand Notice (Section 138(b) of ...",
+      "retrieved_docs": [
+        {
+          "title": "Civil Suit Procedure under CPC",
+          "section": "General",
+          "act": "Code of Civil Procedure",
+          "id": "cpc-civil-suit"
+        },
+        {
+          "title": "Cheque Bounce \u00e2\u20ac\u201d Section 138 NI Act",
+          "section": "138",
+          "act": "Negotiable Instruments Act",
+          "id": "cheque-bounce"
+        },
+        {
+          "title": "Transfer of Property \u00e2\u20ac\u201d Sale and Registration",
+          "section": "54",
+          "act": "Transfer of Property Act",
+          "id": "property-transfer"
+        },
+        {
+          "title": "Property Disputes \u00e2\u20ac\u201d Partition and Succession",
+          "section": "Various",
+          "act": "Hindu Succession Act / CPC",
+          "id": "property-dispute"
+        },
+        {
+          "title": "Employee and Labor Rights",
+          "section": "Various",
+          "act": "Various Labor Laws",
+          "id": "labor-rights"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2476,
+      "llm_response_length": 670
+    },
+    {
+      "id": "q10",
+      "query": "What is the process for claiming motor accident compensation in India under the Motor Vehicles Act?",
+      "domain": "civil",
+      "expected_topics": [
+        "motor accident",
+        "compensation",
+        "tribunal",
+        "mact"
+      ],
+      "llm_only_answer": "In India, the process for claiming motor accident compensation under the Motor Vehicles Act typically involves filing a claim petition before the Motor Accidents Claims Tribunal. The claimant is required to provide necessary documents, such as a police report, medical records, and proof of income, to support their claim. I am not certain about the specific requirements and procedures, but it is generally advised to consult with a legal professional to ensure compliance with the applicable laws and regulations. The tribunal will then assess the claim and award compensation accordingly.",
+      "llm_only_preview": "In India, the process for claiming motor accident compensation under the Motor Vehicles Act typically involves filing a claim petition before the Motor Accidents Claims Tribunal. The claimant is required to provide necessary documents, such as a poli...",
+      "rag_answer": "Claiming motor accident compensation in India is governed by the Motor Vehicles Act, 1988. There are two types of claims: fault-based claims under Section 166 and no-fault claims under Section 163A.\n\n**Step 1: Determine the type of claim**\nIf you want to claim compensation for a motor accident, you need to decide whether you want to file a fault-based claim or a no-fault claim. A fault-based claim requires you to prove the negligence of the driver or owner of the vehicle (Section 166). On the other hand, a no-fault claim provides fixed compensation based on the Second Schedule, without the need to prove fault (Section 163A).\n\n**Step 2: File the claim**\nTo file a claim, you need to approach the Motor Accidents Claims Tribunal (MACT) within 6 months from the date of the accident (extendable with sufficient cause). You can file a petition with the MACT, providing details of the accident, the injuries or damages suffered, and the compensation claimed.\n\n**Step 3: Provide required documents**\nYou need to provide supporting documents, such as:\n* Police report or FIR\n* Medical reports and bills\n* Proof of income (for calculation of compensation)\n* Proof of ownership of the vehicle (if applicable)\n\n**Step 4: Calculation of compensation**\nFor fault-based claims, the compensation is calculated using the multiplier method, where the annual income of the victim is multiplied by a factor based on their age (ranging from 5 to 18) (Section 166). Additional compensation can be claimed for pain and suffering, medical expenses, loss of consortium, and funeral expenses.\n\n**Step 5: Third-party insurance**\nIf the vehicle involved in the accident has third-party insurance, you can claim compensation from the insurance company. Third-party insurance is mandatory for all vehicles in India.\n\n**Hit-and-run cases**\nIn cases of hit-and-run accidents, you can claim compensation from the Solatium Fund through the District Collector.\n\n**Time limit**\nIt is essential to file the claim within 6 months from the date of the accident. If you fail to do so, you may lose your right to claim compensation.\n\nIn conclusion, claiming motor accident compensation in India involves filing a claim with the MACT, providing required documents, and calculating the compensation based on the type of claim. It is recommended to consult a lawyer to ensure that you follow the correct procedure and receive the compensation you are entitled to.\n\nRelevant sections: Motor Vehicles Act, 1988 - Sections 163A, 166.",
+      "rag_preview": "Claiming motor accident compensation in India is governed by the Motor Vehicles Act, 1988. There are two types of claims: fault-based claims under Section 166 and no-fault claims under Section 163A.\n\n**Step 1: Determine the type of claim**\nIf you wan...",
+      "retrieved_docs": [
+        {
+          "title": "Motor Accident Claims",
+          "section": "163A, 166",
+          "act": "Motor Vehicles Act",
+          "id": "motor-accident"
+        },
+        {
+          "title": "Employee and Labor Rights",
+          "section": "Various",
+          "act": "Various Labor Laws",
+          "id": "labor-rights"
+        },
+        {
+          "title": "Civil Suit Procedure under CPC",
+          "section": "General",
+          "act": "Code of Civil Procedure",
+          "id": "cpc-civil-suit"
+        },
+        {
+          "title": "Transfer of Property \u00e2\u20ac\u201d Sale and Registration",
+          "section": "54",
+          "act": "Transfer of Property Act",
+          "id": "property-transfer"
+        },
+        {
+          "title": "Consumer Protection Act, 2019",
+          "section": "General",
+          "act": "Consumer Protection Act",
+          "id": "consumer-protection"
+        }
+      ],
+      "retrieval_relevance_score": 1.0,
+      "quality_label": "RAG Superior",
+      "rag_response_length": 2496,
+      "llm_response_length": 591
+    }
+  ],
+  "dataset_stats": {
+    "cases": {
+      "name": "Indian Legal Cases Dataset",
+      "count": 1400,
+      "source": "Synthetic \u2014 rule-based outcome determination aligned with Indian law patterns",
+      "split": {
+        "train": 1120,
+        "test": 280
+      },
+      "n_features": 27,
+      "feature_names": [
+        "case_type",
+        "court_level",
+        "opposing_party",
+        "desc_length",
+        "word_count",
+        "has_evidence_keywords",
+        "evidence_strength",
+        "has_witness_keywords",
+        "witness_count_hint",
+        "has_document_keywords",
+        "document_strength",
+        "severity_score",
+        "urgency_score",
+        "has_financial_mention",
+        "party_power_imbalance",
+        "flag_first_time_offender",
+        "flag_prior_conviction",
+        "flag_self_defence",
+        "flag_mutual_consent",
+        "flag_confession",
+        "flag_delayed_fir",
+        "flag_rera_registered",
+        "flag_warranty",
+        "flag_trap_laid",
+        "flag_strong_evidence_count",
+        "flag_weak_evidence_count",
+        "rule_score"
+      ],
+      "fields": [
+        {
+          "name": "case_type",
+          "type": "categorical",
+          "description": "Legal domain of the case",
+          "values": [
+            "civil",
+            "consumer",
+            "corporate",
+            "criminal",
+            "family",
+            "property"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "description": "2-3 sentence natural language case narrative",
+          "values": null
+        },
+        {
+          "name": "court_level",
+          "type": "categorical",
+          "description": "Court where the case is filed",
+          "values": [
+            "District Court",
+            "Family Court",
+            "High Court",
+            "Sessions Court",
+            "Supreme Court"
+          ]
+        },
+        {
+          "name": "opposing_party",
+          "type": "categorical",
+          "description": "Type of the opposing party",
+          "values": [
+            "Company",
+            "Government",
+            "Individual",
+            "Organization"
+          ]
+        },
+        {
+          "name": "outcome",
+          "type": "categorical (target)",
+          "description": "Ground-truth case outcome label",
+          "values": [
+            "favourable",
+            "settled",
+            "unfavourable"
+          ]
+        },
+        {
+          "name": "base_fav",
+          "type": "float [0, 1]",
+          "description": "Base favorability score used during synthetic data generation",
+          "values": null
+        }
+      ],
+      "class_distribution": {
+        "favourable": 733,
+        "unfavourable": 455,
+        "settled": 212
+      },
+      "case_type_distribution": {
+        "criminal": 300,
+        "civil": 300,
+        "consumer": 250,
+        "property": 200,
+        "family": 200,
+        "corporate": 150
+      },
+      "court_distribution": {
+        "District Court": 508,
+        "High Court": 495,
+        "Supreme Court": 228,
+        "Sessions Court": 105,
+        "Family Court": 64
+      },
+      "party_distribution": {
+        "Individual": 569,
+        "Company": 334,
+        "Government": 333,
+        "Organization": 164
+      },
+      "sample": [
+        {
+          "case_type": "property",
+          "description": "Real estate: Builder failed to deliver flat on time. National level developer with good track record. Agreement to sell but no registry done.",
+          "court_level": "Supreme Court",
+          "opposing_party": "Individual",
+          "outcome": "favourable",
+          "base_fav": 0.55
+        },
+        {
+          "case_type": "family",
+          "description": "Divorce petition: Desertion for more than 2 years. 14 years of marriage. Two minor children aged 14 and 2.",
+          "court_level": "Family Court",
+          "opposing_party": "Individual",
+          "outcome": "favourable",
+          "base_fav": 0.6
+        },
+        {
+          "case_type": "civil",
+          "description": "Contract dispute: Service agreement violated by contractor. Rs 5 lakhs at stake. Written contract with clear penalty clause exists.",
+          "court_level": "Supreme Court",
+          "opposing_party": "Government",
+          "outcome": "unfavourable",
+          "base_fav": 0.5
+        }
+      ]
+    },
+    "legal_docs": {
+      "name": "Indian Legal Reference Corpus",
+      "count": 25,
+      "source": "Manually curated excerpts from IPC, CPC, HMA, Consumer Protection Act, Transfer of Property Act",
+      "embedding_model": "all-MiniLM-L6-v2 (384-dimensional dense vectors)",
+      "vector_store": "ChromaDB with cosine similarity (HNSW index)",
+      "retrieval": "Top-5 most similar documents per query",
+      "fields": [
+        {
+          "name": "id",
+          "type": "string",
+          "description": "Unique document identifier"
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "description": "Document/section title"
+        },
+        {
+          "name": "content",
+          "type": "text",
+          "description": "Full legal section text (400-600 words)"
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "description": "Section number within the act"
+        },
+        {
+          "name": "act",
+          "type": "string",
+          "description": "Name of the parent legislation"
+        },
+        {
+          "name": "category",
+          "type": "categorical",
+          "description": "Legal domain category"
+        }
+      ],
+      "category_distribution": {
+        "criminal": 8,
+        "family": 5,
+        "civil": 7,
+        "property": 4,
+        "consumer": 1
+      },
+      "act_distribution": {
+        "Indian Penal Code": 7,
+        "Code of Civil Procedure": 1,
+        "Hindu Marriage Act": 1,
+        "Hindu Marriage Act / CrPC 125": 1,
+        "Transfer of Property Act": 1,
+        "Hindu Succession Act / CPC": 1,
+        "Consumer Protection Act": 1,
+        "Code of Criminal Procedure": 2,
+        "Rent Control Acts / Model Tenancy Act": 1,
+        "Information Technology Act": 1,
+        "Various Labor Laws": 1,
+        "Protection of Women from Domestic Violence Act": 1,
+        "Right to Information Act": 1,
+        "Negotiable Instruments Act": 1,
+        "Motor Vehicles Act": 1,
+        "Arbitration and Conciliation Act": 1,
+        "POSH Act 2013": 1,
+        "RFCTLARR Act 2013": 1
+      },
+      "sample": [
+        {
+          "id": "ipc-302",
+          "title": "IPC Section 302 \u00e2\u20ac\u201d Murder",
+          "section": "302",
+          "act": "Indian Penal Code",
+          "category": "criminal",
+          "content_preview": "Section 302 of the Indian Penal Code deals with punishment for murder. Whoever commits murder shall be punished with death, or imprisonment for life, and shall also be liable to fine. Murder is define..."
+        },
+        {
+          "id": "ipc-376",
+          "title": "IPC Section 376 \u00e2\u20ac\u201d Rape",
+          "section": "376",
+          "act": "Indian Penal Code",
+          "category": "criminal",
+          "content_preview": "Section 376 of the Indian Penal Code prescribes punishment for the offence of rape as defined under Section 375. The minimum punishment is rigorous imprisonment for not less than 10 years, which may e..."
+        }
+      ]
+    },
+    "lawyers": {
+      "name": "Legal Professionals Directory",
+      "count": 10,
+      "source": "Synthetic \u2014 curated Indian legal professionals across major cities",
+      "fields": [
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "specialization",
+          "type": "categorical",
+          "values": [
+            "criminal",
+            "civil",
+            "family",
+            "property",
+            "consumer",
+            "corporate"
+          ]
+        },
+        {
+          "name": "experience_years",
+          "type": "integer"
+        },
+        {
+          "name": "win_rate",
+          "type": "float [0,1]"
+        },
+        {
+          "name": "jurisdiction",
+          "type": "string"
+        },
+        {
+          "name": "location",
+          "type": "string"
+        },
+        {
+          "name": "languages",
+          "type": "array[string]"
+        },
+        {
+          "name": "practice_areas",
+          "type": "array[string]"
+        }
+      ],
+      "sample": [
+        {
+          "name": "Adv. Rajesh Sharma",
+          "specialization": "criminal",
+          "experience_years": 18,
+          "win_rate": 0.78,
+          "jurisdiction": "Maharashtra",
+          "location": "Pune",
+          "contact": "+91 98765 43210",
+          "email": "rajesh.sharma@lawfirm.in",
+          "office_address": "302, Laxmi Tower, FC Road, Shivajinagar, Pune 411005",
+          "lat": 18.5308,
+          "lng": 73.8475,
+          "education": "LL.B, ILS Law College, Pune \u00c2\u00b7 LL.M (Criminal Law), Symbiosis",
+          "bar_council_id": "MH/1245/2008",
+          "languages": [
+            "English",
+            "Hindi",
+            "Marathi"
+          ],
+          "practice_areas": [
+            "Criminal Defence",
+            "Bail Applications",
+            "NDPS Act",
+            "White Collar Crime"
+          ],
+          "office_hours": "Mon-Sat: 10:00 AM - 7:00 PM",
+          "description": "Specializing in criminal defence with 18 years of experience. Successfully represented 500+ clients in sessions courts across Maharashtra."
+        },
+        {
+          "name": "Adv. Priya Kulkarni",
+          "specialization": "family",
+          "experience_years": 12,
+          "win_rate": 0.82,
+          "jurisdiction": "Maharashtra",
+          "location": "Pune",
+          "contact": "+91 98234 56789",
+          "email": "priya.kulkarni@familylaw.in",
+          "office_address": "105, Sagar Arcade, Deccan Gymkhana, Pune 411004",
+          "lat": 18.5167,
+          "lng": 73.8414,
+          "education": "LL.B, Fergusson College \u00c2\u00b7 Diploma in Family Mediation",
+          "bar_council_id": "MH/2891/2014",
+          "languages": [
+            "English",
+            "Hindi",
+            "Marathi"
+          ],
+          "practice_areas": [
+            "Divorce & Separation",
+            "Child Custody",
+            "Domestic Violence",
+            "Maintenance Claims"
+          ],
+          "office_hours": "Mon-Fri: 9:30 AM - 6:30 PM",
+          "description": "Compassionate family law practitioner focused on mediation-first approach. Handled 300+ family disputes with 82% favourable outcomes."
+        }
+      ]
+    }
+  }
+}
