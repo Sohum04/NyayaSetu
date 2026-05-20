@@ -7,7 +7,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://nyayasetu-api-production.up.railway.app/api/:path*"
+      "destination": "https://nyayasetu-backend-production.up.railway.app/api/:path*"
     },
     {
       "source": "/((?!api|assets|.*\\..*).*)",
